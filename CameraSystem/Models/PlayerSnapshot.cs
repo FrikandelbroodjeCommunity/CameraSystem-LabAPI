@@ -2,6 +2,7 @@
 using System.Linq;
 using CameraSystem.Managers;
 using CustomPlayerEffects;
+using InventorySystem.Items;
 using LabApi.Features.Wrappers;
 using PlayerRoles;
 using PlayerRoles.FirstPersonControl.Thirdperson.Subcontrollers;

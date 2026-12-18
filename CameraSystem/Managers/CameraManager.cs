@@ -5,6 +5,7 @@ using CameraSystem.Models;
 using CustomPlayerEffects;
 using Footprinting;
 using Interactables.Interobjects;
+using InventorySystem.Items;
 using InventorySystem.Items.Armor;
 using InventorySystem.Items.Firearms.Attachments;
 using InventorySystem.Items.Usables.Scp1344;
